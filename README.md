@@ -1,48 +1,85 @@
-<h1>HI I'M KARTIKAY KUMAR</h1>
-
-<h3 align="center">A Passionate Business Analyst</h3>
-
-<img align="right" alt="Coding" width="400"  src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif" />
-
-- 🔭 I’m currently working on **Netflix Data Visulisation**
-
-- 🌱 I’m currently learning **SQL Advanced**
-
-- 👯 I’m looking to collaborate on **Projects and Contracts**
-
-
-- 📫 How to reach me **kartikay.work02@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/kartikayk/" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="30" width="40" />
-</a>
+<h1 align="center">Kartikay Kumar</h1>
+<h3 align="center">Data Engineering · Business Intelligence · Applied AI</h3>
+<p align="center">
+  Building reliable data pipelines and intelligent analytics systems.
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kartikayk/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:kartikay.work02@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+---
 
+## About me
 
+I'm a BI analyst intern with a computer science background, building toward data engineering roles. My interests lie at the intersection of cloud data platforms, reliable ETL pipelines, business intelligence and evidence-grounded AI.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
+- Working with Microsoft Fabric, Azure Databricks, SQL, PySpark and Power BI.
+- Building metadata-driven pipelines, incremental processing and data quality workflows.
+- Exploring AI agents, natural-language analytics and automated evaluation.
+- Open to data engineering and analytics engineering opportunities.
 
-  <!-- Python -->
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
+## Featured project — AETHER
 
-  <!-- MySQL / SQL -->
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
+[**AETHER · AI-ready enterprise lakehouse**](https://github.com/Kartikay1212/aether-ai-lakehouse)
 
-  <!-- Tableau -->
-  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="tableau" width="40" height="40"/>
-  </a>
+![AETHER CI](https://github.com/Kartikay1212/aether-ai-lakehouse/actions/workflows/ci.yml/badge.svg)
 
-  <!-- Power BI -->
-<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="powerbi" width="40" height="40"/>
-</a>
-</p>
+An end-to-end synthetic-data platform designed to turn unreliable business records into trusted analytics and evidence-backed AI answers.
+
+```mermaid
+flowchart LR
+    A[Raw data] --> B[Bronze]
+    B --> C[Silver]
+    C --> D[Gold]
+    C --> Q[Quality checks]
+    D --> E[BI dashboards]
+    D --> F[AI analytics]
+    F --> G[Evaluation]
+```
+
+| Engineering | Intelligence |
+| --- | --- |
+| PySpark and Delta Lake | Databricks Genie |
+| Incremental ETL and SCD Type 2 | Read-only SQL tools |
+| Data quality and batch reconciliation | Document retrieval |
+| Docker and GitHub Actions | Automated AI regression tests |
+
+**Verified milestones:** Databricks incremental workflow, reconciliation of 3,033 synthetic records, initial Genie validation and passing local CI. Live LLM evaluation and Fabric deployment are still in progress.
+
+[Explore the repository →](https://github.com/Kartikay1212/aether-ai-lakehouse)
+
+## Technical toolkit
+
+**Data engineering & cloud**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-0088CC?style=flat-square)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-087F5B?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+
+**Analytics & visualization**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-2563EB?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+
+**Engineering & AI**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Prefect](https://img.shields.io/badge/Prefect-334155?style=flat-square)
+![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-7C3AED?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
+
+## Current focus
+
+Reliable lakehouse architectures, orchestration, data governance, AI evaluation and production-style engineering practices.
+
+---
+
+<p align="center"><b>Build reliable data. Deliver meaningful insights. Make AI accountable.</b></p>
