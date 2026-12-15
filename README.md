@@ -65,7 +65,6 @@ flowchart LR
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-2563EB?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
 **Engineering & AI**
 
