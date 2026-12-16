@@ -45,7 +45,7 @@ flowchart LR
 | Data quality and batch reconciliation | Document retrieval |
 | Docker and GitHub Actions | Automated AI regression tests |
 
-**Verified milestones:** Databricks incremental workflow, reconciliation of 3,033 synthetic records, initial Genie validation and passing local CI. Live LLM evaluation and Fabric deployment are still in progress.
+**Verified milestones:** Databricks incremental workflow and reconciliation of 3,033 synthetic records (2,970 accepted, 33 rejected, 30 duplicates); dashboard definition verified through API readback; live Genie SQL validation; 23 local regression tests and Docker health checks passed in [CI #55](https://github.com/Kartikay1212/aether-ai-lakehouse/actions/runs/49796949219). [CI #60](https://github.com/Kartikay1212/aether-ai-lakehouse/actions/runs/49798705910) also passed. Dashboard browser rendering and general LLM factuality remain unverified. Fabric is an optional, unverified reference outside the release scope.
 
 [Explore the repository →](https://github.com/Kartikay1212/aether-ai-lakehouse)
 
